@@ -1,0 +1,394 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+header.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+@media (max-width:768px){
+
+header.header{
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 30px;
+padding:20px;
+}
+
+.menu{
+display: flex;
+text-align:center;
+}
+
+}
+img.ima_logo {
+    width: 90px;
+}
+a {
+    text-decoration: none;
+    margin-left: 20px;
+        color: #555;
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 400;
+    font-family: 'Poppins';
+}
+.ugc {
+    display: flex;
+}
+.section {
+    background: #2D5676;
+    padding: 40px;
+}
+img.img_one {
+    width: 65px;
+    margin-right: 10px;
+    padding: 20px 0px;
+}
+button.but_one {
+    background-color: #F74D11;
+    padding: 12px 30px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-family: 'Poppins';
+     transition: 0.4s;  
+}
+button.but_one:hover{
+    transform: scale(1.1);
+}
+.section_two {
+    padding: 40px;
+}
+p.manipal {
+    padding: 20px 0px;
+        font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    font-family: 'Poppins';
+}
+button.but_two {
+    padding: 12px 70px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background: #F74D11;
+    font-family: 'Poppins';
+     transition: 0.4s;  
+}
+button.but_two:hover{
+    transform: scale(1.1);
+}
+h1.About {
+    font-size: 26px;
+    line-height: 26px;
+    font-weight: 600;
+    font-family: 'Poppins';
+}
+.section_but {
+    display: flex;
+    justify-content: center;
+        padding: 0px 0px 40px;
+}
+.master {
+    margin-right: 20px;
+}
+button.but_master {
+    background: rgb(246, 73, 19);
+    border: none;
+    padding: 12px 50px;
+    text-align: center;
+    color: white;
+}
+/* .section_three {
+    padding: 40px;
+} */
+p.Jaipur.Manipal {
+    padding: 25px 40px 40px 40px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 17px;
+    font-weight: 400;
+    font-family: 'Poppins';
+}
+h1.University.Jaipur {
+    text-align: center;
+    font-family: 'Poppins';
+    font-size: 31px;
+    line-height: 31px;
+    font-weight: 600;
+}
+.section_big {
+    display: flex;
+   padding: 0px 40px;
+    gap: 20px;
+}
+@media (max-width:768px){
+
+.section_big{
+flex-direction:column;
+padding:20px;
+}
+}
+.section_max {
+    background: #FAF6F1;
+    padding: 50px 0px;
+}
+.section_com {
+    background: white;
+    padding: 40px;
+}
+h3.heading_one {
+    font-size: 21px;
+    line-height: 21px;
+    font-family: Poppins;
+    font-weight: 500;
+    padding: 0px 0px 20px;
+}
+p.pera_one {
+    font-size: 13px;
+    line-height: 15px;
+    font-family: Poppins;
+    font-weight: 400;
+    color: #7a7a7a;
+    padding: 0px 0px 20px;
+}
+p.pera {
+    font-size: 14px;
+    line-height: 25px;
+    color: #7a7a7a;
+    font-family: sans-serif;
+    padding: 0px 0px 10px;
+}
+button.but_more {
+    background: #F9540C;
+    border: none;
+    color: white;
+    padding: 11px 60px;
+    width: 100%;
+    border-radius: 5px;
+     transition: 0.4s;
+}
+button.but_more:hover{
+    transform: scale(1.1);
+}
+.Eligibility {
+    padding: 40px;
+    background-color: #F9520D;
+}
+@media (max-width:768px){
+
+.section_online{
+flex-direction: column;
+}
+
+.pera_online{
+width:100%;
+}
+
+img.img_manipal{ 
+    max-width: 100%;
+}
+
+}
+.section_online {
+    display: flex;
+    padding: 20px 0px;
+    gap: 30px;
+}
+h2.Criteria {
+    text-align: center;
+    font-size: 23px;
+    line-height: 23px;
+    font-weight: 600;
+    font-family: Poppins, sans-serif;
+    padding: 0px 0px 20px;
+    color: white;
+}
+img.img_manipal {
+    width: 450px;
+}
+.pera_online {
+    align-content: center;
+}
+p.Online.courses {
+    font-size: 14px;
+    line-height: 20px;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    color: white;
+}
+.but_free {
+    text-align: -webkit-center;
+    padding: 40px 0px;
+}
+button.but_get {
+    background: rgb(5, 52, 101);
+    color: white;
+    padding: 12px 60px;
+    border: none;
+    border-radius: 5px;
+        font-size: 15px;
+    line-height: 15px;
+    font-family: sans-serif;
+    font-weight: 600;
+    transition: 0.4s;
+}
+button.but_get:hover{
+    background-color: #F9520D;
+    border: 2px solid rgb(5, 52, 101);
+    color: black;
+     transform: scale(1.1);
+}
+.section_program {
+    padding: 40px;
+    text-align: center;
+}
+h2.Online_program {
+    font-size: 20px;
+    line-height: 20px;
+    padding: 0px 0px 20px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+p.pera_every {
+    font-size: 13px;
+    line-height: 17px;
+    font-weight: 400;
+    font-family: sans-serif;
+}
+.section_inclusivity {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 0px;
+}
+@media (max-width:768px){
+
+.section_inclusivity{
+grid-template-columns: 1fr;
+}
+
+}
+h3.inclusivity {
+    text-align: justify;
+    padding: 0px 25px 10px;
+    color: #ee3024;
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 600;
+}
+p.extends {
+    text-align: justify;
+    padding: 0px 20px;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    line-height: 19px;
+    font-weight: 400;
+}
+img.manipal_degree {
+    width: 100%;
+}
+.section_frequently {
+    padding: 40px;
+}
+summary {
+    padding: 20px 0px 20px 20px;
+    border: 1px solid black;
+}
+summary:active{
+    color: #ee3024;
+}
+h2.frequently {
+    padding: 0px 0px 25px;
+}
+p.various {
+    border: 1px solid black;
+    padding: 20px;
+}
+.section_specialization {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    background: #222222;
+    padding: 40px;
+}
+@media (max-width:768px){
+
+.section_specialization {
+grid-template-columns: 1fr;
+}
+
+.left-box{
+width:100%;
+}
+
+}
+li {
+    color: #afafaf;
+    font-size: 13px;
+    line-height: 16px;
+    font-weight: 500;
+    font-family: Poppins, sans-serif;
+    padding: 0px 8px 15px;
+}
+h2.top {
+    color: #afafaf;
+    font-size: 16px;
+    line-height: 16px;
+    font-family: sans-serif;
+    font-weight: 500;
+    padding: 0px 0px 20px;
+}
+h2.more {
+    color: white;
+    font-family: sans-serif;
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+}
+p.Programs {
+    color: white;
+    padding: 20px 0px 20px;
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    line-height: 22px;
+    font-weight: 400;
+    text-align: center;
+}
+.section_more {
+    padding: 20px;
+    background: #ED6A01;
+    border-radius: 5px;
+}
+button.back {
+    border: none;
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 15px;
+}
+.privacy {
+    text-align: center;
+    color: #3cc1ff;
+    background: #222222;
+    padding: 0px 0px 20px;
+}
+p.information {
+    padding: 20px 40px 20px 40px;
+    background: #1B1B1B;
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 13px;
+    line-height: 13px;
+    font-weight: 400;
+}
+
